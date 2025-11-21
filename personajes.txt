@@ -1,3 +1,7 @@
 PERSONAJES
+<<<<<<< HEAD
 Yoda
 Obiwan Kenobi
+3PO
+R2D2
+>>>>>>> droides
